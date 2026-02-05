@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Learning Platform</title>
+</head>
+
+<body>
+  <h1>Welcome</h1>
+
+  <p>
+    This is a student-focused learning platform for Classes 8–12.
+    Here you will find notes, important questions, and student blogs.
+  </p>
+
+  <h2>What we offer</h2>
+  <ul>
+    <li>Syllabus-wise notes</li>
+        <li>-Notes for Grade 8-12</li>
+        <li>-Syllbus wise questions </li>
+    <li>Important questions</li>
+    <li>-Questions frequently asked in exams<li>
+    <li>-<Competencey based questions</li>
+    <li>Student-written blogs</li>
+     <li>    Our platform helps students to open up and show case their talent and and mak friends of thire own taste
+    <li>Study clubs (coming soon)</li>
+    <li>     Clubs where they r made by the students to foem study groups, make friends and understand eachother and the world</li>
+  </ul>
+
+  <p>
+    Built with care for students.
+  </p>
+</body>
+</html>
